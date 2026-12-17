@@ -57,4 +57,5 @@ Possible future improvements include adding a database to save activities perman
 
 The Daily Planner provides a simple way to organize everyday activities and manage time more effectively. Developing this application helped me gain practical experience with Python, especially with graphical interfaces, functions, dictionaries, input validation, and desktop notifications.
 
-Although the application currently focuses on basic scheduling and reminders, it has potential for further development and additional features.# python-daily-planner
+Although the application currently focuses on basic scheduling and reminders, it has potential for further development and additional features.
+
